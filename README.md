@@ -25,7 +25,7 @@ I'm passionate about learning new technologies and applying my knowledge through
 **Cloud Platforms**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+
 
 **DevOps & Automation**
 
