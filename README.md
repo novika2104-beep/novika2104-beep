@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Nidhi Kamble!
 
-### ☁️ Aspiring Cloud & DevOps Engineer | MCA Graduate
+### ☁️ Aspiring Cloud & DevOps Engineer | MCA Graduate   
 
 I'm a recent MCA graduate with a BCA background and hands-on project experience in **AWS Cloud, Linux Administration, and DevOps technologies**. I enjoy building cloud infrastructure, automating deployments, working with containers, and exploring scalable solutions.
 
