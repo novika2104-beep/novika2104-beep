@@ -83,14 +83,6 @@ I'm passionate about learning new technologies and applying my knowledge through
 
 ---
 
-### 📊 GitHub Overview
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=novika2104-beep&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=novika2104-beep&layout=compact&theme=tokyonight)
-
----
-
 ### 🤝 Let's Connect!
 
 I'm always interested in connecting with developers, cloud enthusiasts, and DevOps professionals.
